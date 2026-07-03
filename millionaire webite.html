@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hope Foundation | Donate</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f4f7fb;
+color:#333;
+}
+
+header{
+background:#0057b8;
+color:white;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+.hero{
+padding:90px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+}
+
+.hero-text{
+width:50%;
+}
+
+.hero h1{
+font-size:52px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#0b7dff;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-size:18px;
+}
+
+.hero img{
+width:420px;
+}
+
+.section{
+padding:80px 10%;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.donate{
+background:white;
+padding:40px;
+border-radius:12px;
+max-width:600px;
+margin:auto;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+input,select{
+width:100%;
+padding:15px;
+margin-top:15px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#0b7dff;
+color:white;
+border:none;
+margin-top:20px;
+font-size:18px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.payment-icons{
+display:flex;
+gap:20px;
+margin-top:25px;
+font-size:18px;
+font-weight:bold;
+color:#0057b8;
+flex-wrap:wrap;
+}
+
+footer{
+background:#222;
+color:white;
+padding:40px;
+text-align:center;
+margin-top:60px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h2>Hope Foundation</h2>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Projects</a>
+<a href="#">Donate</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Every Donation Makes a Difference</h1>
+
+<p>
+Support education, healthcare, disaster relief,
+and food assistance around the world.
+Your contribution changes lives.
+</p>
+
+<a class="btn" href="#donate">Donate Now</a>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=700" alt="Donation">
+
+</section>
+
+<section class="section">
+
+<h2>Our Mission</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Education</h3>
+<p>Helping children receive quality education.</p>
+</div>
+
+<div class="card">
+<h3>Healthcare</h3>
+<p>Medical assistance for underprivileged families.</p>
+</div>
+
+<div class="card">
+<h3>Food Support</h3>
+<p>Providing meals to communities in need.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="donate" class="section">
+
+<div class="donate">
+
+<h2>Make a Donation</h2>
+
+<form>
+
+<input
+type="text"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+placeholder="Email"
+required>
+
+<input
+type="number"
+placeholder="Donation Amount"
+required>
+
+<select>
+
+<option>Credit/Debit Card</option>
+<option>UPI</option>
+<option>Net Banking</option>
+<option>PayPal</option>
+
+</select>
+
+<button type="submit">
+Proceed to Secure Payment
+</button>
+
+</form>
+
+<div class="payment-icons">
+
+<span>💳 Visa</span>
+
+<span>MasterCard</span>
+
+<span>UPI</span>
+
+<span>PayPal</span>
+
+<span>Razorpay</span>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Hope Foundation
+
+<br><br>
+
+Secure Donation Platform
+
+</footer>
+
+</body>
+</html>
